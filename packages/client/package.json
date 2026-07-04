@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@azure/msal-browser": "^3.24.0",
-    "@azure/web-pubsub-client": "^1.0.0"
+    "@azure/web-pubsub-client": "^1.1.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
